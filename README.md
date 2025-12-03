@@ -25,6 +25,22 @@
 
 ---
 
+## 📸 Screenshots
+
+### Main Dashboard
+![Main Dashboard](./screenshots/Screenshot%202025-12-03%20183200.png)
+
+### Link Creation
+![Link Creation](./screenshots/Screenshot%202025-12-03%20183217.png)
+
+### Link Management
+![Link Management](./screenshots/Screenshot%202025-12-03%20183230.png)
+
+### Statistics View
+![Statistics](./screenshots/Screenshot%202025-12-03%20183322.png)
+
+---
+
 ## ✨ Features
 
 ### 🔗 Core Features
